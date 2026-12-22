@@ -11,9 +11,9 @@ profile:
   image_circular: false # crops the image to make it circular
   more_info: >
     <div style="font-size: 0.7em; text-align: center;">
-      <p>Inter-American Development Bank (IDB)</p>
-      <p>1300 New York Ave NW</p>
-      <p>Washington, DC, United States</p>
+      <p>Teachers College, Columbia University</p>
+      <p>525 W 120th St, NY 10027</p>
+      <p>New York, United States</p>
        <p>Email: spo2111@tc.columbia.edu</p>
     </div>
 
